@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment configurations
+.env
+
+# SQLite Database files
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+
+# Uploaded article assets
+uploads/*
+!uploads/.gitkeep
+
+# System files
+.DS_Store
+*.log
